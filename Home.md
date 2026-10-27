@@ -1,4 +1,6 @@
 Welcome to the cuedis wiki!
+https://cuedis.com/
+
 Your business has a memory.
 
 Your database already knows what's going wrong. Cuedis tells you.
